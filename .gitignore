@@ -1,0 +1,19 @@
+# Build artefacts
+node_modules/
+dist/
+public/
+
+# Deno
+deno.lock
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
